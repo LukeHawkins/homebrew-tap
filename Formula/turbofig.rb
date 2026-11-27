@@ -1,15 +1,15 @@
 class Turbofig < Formula
-  desc "The always-on Figma design agent: a Rust daemon plus a thin Figma plugin"
+  desc "Free, always-on bridge that lets Claude Code, Cursor and Copilot drive Figma"
   homepage "https://github.com/LukeHawkins/turbofig"
-  version "0.1.0"
+  version "0.2.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/LukeHawkins/turbofig/releases/download/v0.1.0/turbofig-aarch64-apple-darwin.tar.xz"
-      sha256 "3335220d1d0fc9fac05bde7503bd9bde712161cf3410dadbcdb5e17d5936a70b"
+      url "https://github.com/LukeHawkins/turbofig/releases/download/v0.2.0/turbofig-aarch64-apple-darwin.tar.xz"
+      sha256 "bfdfb3e58513f795093cd0a073e86c55a4ac44b14627ddbcbd5ed62bf1a12e80"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/LukeHawkins/turbofig/releases/download/v0.1.0/turbofig-x86_64-apple-darwin.tar.xz"
-      sha256 "55532eec32a350c9d63476a343311604081ce1129a79498e014ada404d2c83ac"
+      url "https://github.com/LukeHawkins/turbofig/releases/download/v0.2.0/turbofig-x86_64-apple-darwin.tar.xz"
+      sha256 "6a44b14474b9f4852ac03c0153c4bb61001c56122826554cc60c0e7402a9fbd2"
     end
   end
   license "MIT"
