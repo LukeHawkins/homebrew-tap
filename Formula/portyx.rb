@@ -1,9 +1,9 @@
 class Portyx < Formula
   desc "New-tab dashboard for Safari backed by an always-on local daemon"
   homepage "https://github.com/LukeHawkins/portyx"
-  url "https://github.com/LukeHawkins/portyx/releases/download/v0.1.1/portyx-0.1.1-darwin-arm64.tar.gz"
+  url "https://github.com/LukeHawkins/portyx/releases/download/v0.1.2/portyx-0.1.2-darwin-arm64.tar.gz"
   # ops/update-formula.ts sets the url and the sha256 for each release
-  sha256 "bea4e954923763799a09058d2fd583f4f0b09beb25325bfe6e2d84704456bcd6"
+  sha256 "075fe9ae754f43b49c084366037a4c97f0684906e65a988828602768dd486d38"
   license "MIT"
 
   depends_on arch: :arm64
