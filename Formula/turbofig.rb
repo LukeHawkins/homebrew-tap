@@ -1,15 +1,15 @@
 class Turbofig < Formula
   desc "Free, always-on bridge that lets Claude Code, Cursor and Copilot drive Figma"
   homepage "https://github.com/LukeHawkins/turbofig"
-  version "0.2.2"
+  version "0.3.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/LukeHawkins/turbofig/releases/download/v0.2.2/turbofig-aarch64-apple-darwin.tar.xz"
-      sha256 "b060becfaa48608cfdb53cd6bffe2ed71372ffe21fb48eec3f9b21121a1d0b07"
+      url "https://github.com/LukeHawkins/turbofig/releases/download/v0.3.0/turbofig-aarch64-apple-darwin.tar.xz"
+      sha256 "7913c5b5b0115d804f8a6120bc8ccf331cffa2aa79f0ca30c6be93afd332f118"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/LukeHawkins/turbofig/releases/download/v0.2.2/turbofig-x86_64-apple-darwin.tar.xz"
-      sha256 "4bb9156e14390a3207d8c2be6a03678407610fabbee53e3204f37e664435b26f"
+      url "https://github.com/LukeHawkins/turbofig/releases/download/v0.3.0/turbofig-x86_64-apple-darwin.tar.xz"
+      sha256 "80604d4c4da60f94c2ed49c26b754a60934ac2d82f417fbed829f5f27ce3fa6c"
     end
   end
   license "MIT"
